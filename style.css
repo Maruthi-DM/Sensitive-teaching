@@ -1,0 +1,52 @@
+body{
+     background-color: aqua;
+}
+
+#kp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+#m1,#m2,#m3,#m4,#m5,#m6,#m7,#m8,#m9{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 100px;
+}
+
+#jai{
+ display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+#j1,#j2{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;  
+    border-radius: 50px; 
+}
+
+
+
+
+#t1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+
+}
+#w1,#w2,#w3,#w4,#w5{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 35px;
+}
+
+
+#box{
+    height: 200px;
+    width: 200px;
+}

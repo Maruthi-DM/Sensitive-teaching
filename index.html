@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="kp">
+        
+        <div onclick="pink()"id="m1"></div> 
+        <div onclick="red()"id="m2"></div> 
+        <div onclick="black()"id="m3"></div> 
+        <div onclick="purple()"id="m4"></div> 
+        <div onclick="green()"id="m5"></div> 
+        <div onclick="bisque()"id="m6"></div> 
+        <div onclick="blueviolet()"id="m7"></div> 
+        <div onclick="violet()"id="m8"></div> 
+        <div onclick="blue()"id="m9"></div> 
+    </div>
+
+    <div id="jai">
+    <div  onclick="j1()"  id="j1"> </div>
+    <div  onclick="j2()"  id="j2"></div>
+</div>
+   
+
+
+
+     <div id="t1">
+    <div  onclick="t1()" id="w1"></div>
+    <div id="w2"></div>
+    <div id="w3"></div>
+    <div id="w4"></div>
+    <div id="w5"></div>
+    </div>
+    
+
+    <button  onclick="hi()"  id="box">HELLO WORLD</button>
+
+    <button onclick="ji()"  id="u">ICCA COLLEGE</button>
+
+
+    <script src="./stcript.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+<style>
+    .highlight {
+      color: white;
+      background-color: green;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <p id="myPara">This is a paragraph.</p>
+  <button onclick="addClass()">Add Class</button>
+  <button onclick="removeClass()">Remove Class</button>
+  <button onclick="toggleClass()">Toggle Class</button>
+  <button onclick="checkClass()">Check Class</button>
+
+  <script>
+    const para = document.getElementById("myPara");
+
+    function addClass() {
+      para.classList.add("highlight");
+    }
+
+    function removeClass() {
+      para.classList.remove("highlight");
+    }
+
+    function toggleClass() {
+      para.classList.toggle("highlight");
+    }
+
+    function checkClass() {
+      if (para.classList.contains("highlight")) {
+        alert("Class 'highlight' is present");
+      } else {
+        alert("Class 'highlight' is NOT present");
+      }
+    }
+  </script>
+    
+  </body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
